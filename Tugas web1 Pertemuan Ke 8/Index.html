@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <title>Data Perpustakaan</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+
+        <h1>Perpustakaan</h1>
+        <p>Pengelolaan Data Buku</p>
+
+        <h3>Tambah Data Buku</h3>
+
+        <form id="formBuku">
+
+            <input type="text" id="judul"
+                placeholder="Judul Buku" required>
+
+            <input type="text" id="penulis"
+                placeholder="Nama Penulis" required>
+
+            <input type="text" id="penerbit"
+                placeholder="Nama Penerbit" required>
+
+            <input type="text" id="edisi"
+                placeholder="Edisi Buku" required>
+
+            <input type="number" id="stok"
+                placeholder="Jumlah Stok" min="0" required>
+
+            <button type="submit" id="tombol">
+                Tambah Buku
+            </button>
+
+        </form>
+
+        <h3>Daftar Buku</h3>
+
+        <table>
+            <thead>
+                <tr>
+                    <th>No</th>
+                    <th>Judul</th>
+                    <th>Penulis</th>
+                    <th>Penerbit</th>
+                    <th>Edisi</th>
+                    <th>Stok</th>
+                    <th>Aksi</th>
+                </tr>
+            </thead>
+
+            <tbody id="dataBuku">
+            </tbody>
+        </table>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>

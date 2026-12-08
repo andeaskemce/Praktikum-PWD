@@ -1,0 +1,96 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #eeeeee;
+    margin: 0;
+    padding: 20px;
+}
+
+.container {
+    width: 90%;
+    margin: auto;
+    background-color: white;
+    padding: 25px;
+    border-radius: 8px;
+}
+
+h1 {
+    text-align: center;
+    color: #24476b;
+}
+
+p {
+    text-align: center;
+    color: gray;
+    margin-bottom: 30px;
+}
+
+h3 {
+    color: #24476b;
+    margin-top: 25px;
+}
+
+form {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-bottom: 30px;
+}
+
+input {
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    flex: 1 1 180px;
+}
+
+button {
+    padding: 10px 15px;
+    border: none;
+    border-radius: 5px;
+    background-color: #24476b;
+    color: white;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #17324e;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 15px;
+}
+
+th, td {
+    border: 1px solid #ccc;
+    padding: 10px;
+    text-align: center;
+}
+
+th {
+    background-color: #24476b;
+    color: white;
+}
+
+tr:nth-child(even) {
+    background-color: #f2f2f2;
+}
+
+.edit {
+    background-color: orange;
+}
+
+.hapus {
+    background-color: red;
+}
+
+@media (max-width: 700px) {
+    .container {
+        overflow-x: auto;
+    }
+
+    table {
+        min-width: 700px;
+    }
+}
